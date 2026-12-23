@@ -6,7 +6,7 @@ lighting and simple mouse button jobs are stored in the devices themselves.
 Keyboard keys, and buttons that control media, type text or open apps and
 websites, work while RazerTuner runs.
 
-**Download:** [RazerTuner-0.4.0.exe](https://github.com/sverre200/RazerTuner/releases/download/v0.4.0/RazerTuner-0.4.0.exe)
+**Download:** [RazerTuner-0.5.0.exe](https://github.com/sverre200/RazerTuner/releases/download/v0.5.0/RazerTuner-0.5.0.exe)
 
 Run the downloaded file. It installs itself for your user (no admin), adds
 RazerTuner to the Start menu and starts. The file isn't code-signed, so
