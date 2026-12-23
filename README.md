@@ -6,6 +6,10 @@ lighting and simple mouse button jobs are stored in the devices themselves.
 Keyboard keys, and buttons that control media, type text or open apps and
 websites, work while RazerTuner runs.
 
+While it runs, a button or key can also open a small window with Claude or
+ChatGPT, on top of games too. It shows the real websites with your own
+account, and your sign-ins stay on your PC.
+
 **Download:** [RazerTuner-0.5.0.exe](https://github.com/sverre200/RazerTuner/releases/download/v0.5.0/RazerTuner-0.5.0.exe)
 
 Run the downloaded file. It installs itself for your user (no admin), adds
