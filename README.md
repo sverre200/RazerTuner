@@ -1,8 +1,10 @@
 # RazerTuner
 
-A small Windows app that sets DPI and lighting on a Razer Naga V3 Pro mouse
-and a Razer Huntsman V2 keyboard, without Razer Synapse. Settings are stored
-in the devices themselves, so nothing needs to keep running.
+A small Windows app that sets DPI, lighting and buttons on a Razer Naga V3
+Pro mouse and a Razer Huntsman V2 keyboard, without Razer Synapse. DPI,
+lighting and simple mouse button jobs are stored in the devices themselves.
+Keyboard keys, and buttons that control media, type text or open apps and
+websites, work while RazerTuner runs.
 
 **Download:** [RazerTuner-0.4.0.exe](https://github.com/sverre200/RazerTuner/releases/download/v0.4.0/RazerTuner-0.4.0.exe)
 
